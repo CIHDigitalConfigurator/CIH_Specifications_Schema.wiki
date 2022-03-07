@@ -1,7 +1,3 @@
-Welcome to the CIH_Specifications_Schema wiki!
-
-
-
 
 # Conditions
 
@@ -20,30 +16,45 @@ By decoupling the rule from the targets of the rule, we can see that this specif
 
 “is a Column” “must be shorter than 3 meters” 
  
-
 Thanks to this structuring, a specification can be applied to any heterogeneous set of objects. 
  
 
 <img width="350" alt="image" src="https://user-images.githubusercontent.com/6352844/157032241-600d90e4-b0a1-4c49-9a76-8ad9a59ce522.png">
 
 
- 
-
 In conclusion, we can say that an Object Specification is defined as: 
 
+
+> Object Specification = Filter Conditions + Check Conditions 
+
  
 
-Object Specification = Filter Conditions + Check Conditions 
+This effectively can be seen as a sort of “two-step” data validation process.  
 
- 
-
-This effectively can be seen as a sort of “two-step” data validation process:  
-
-first a filter (or set of filters) that returns the objects that should be checked,  
-
-with second the checking rule(s) to be applied. 
 
 ## FilterConditions
 
+
+A condition that filters objets and returns the objects that should be checked as part of a Specification.
+
+It can also be a combined set of filter conditions.
+
+### Example
+
+For the Specification:
+> “Columns must be shorter than 3 meters” 
+
+The filter condition is a condition that returns the “who”, i.e. the objects that are Columns.
+
+
 ## CheckConditions
+
+Conditions that verifies that the objects passed by the Filter Conditions respect some clause.
+
+### Example
+
+For the Specification:
+> “Columns must be shorter than 3 meters” 
+
+The check condition here is a process that verifies that Column objects - as passed by the FilterCondition - are "shorter than 3 meters".
 
