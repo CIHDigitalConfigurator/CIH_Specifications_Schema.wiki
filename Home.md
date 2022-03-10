@@ -36,7 +36,7 @@ Thanks to this structuring, a specification can be applied to any heterogeneous 
 In conclusion, we can say that an Object Specification is defined as: 
 
 
-_**> Object Specification = Filter Conditions + Check Conditions **_
+> **Object Specification = Filter Conditions + Check Conditions**
 
  
 
