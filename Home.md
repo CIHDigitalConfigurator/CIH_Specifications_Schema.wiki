@@ -20,12 +20,12 @@ Second, we can then define who is to respect some rule by using another rule to 
  
 As an example of a very simple object specification:  
 
-“Columns must be shorter than 3 meters” 
+_“Columns must be shorter than 3 meters” _
 
 By decoupling the rule from the targets of the rule, we can see that this specification can be composed by two conditions: a filter condition that returns the “who” (Columns), followed by a check condition that gives the actual verification rule (shorter than). Constructing in this way we achieve the same result: 
 
 
-“is a Column” “must be shorter than 3 meters” 
+_“is a Column” “must be shorter than 3 meters” _
  
 Thanks to this structuring, a specification can be applied to any heterogeneous set of objects. 
  
@@ -36,7 +36,7 @@ Thanks to this structuring, a specification can be applied to any heterogeneous 
 In conclusion, we can say that an Object Specification is defined as: 
 
 
-> Object Specification = Filter Conditions + Check Conditions 
+_**> Object Specification = Filter Conditions + Check Conditions **_
 
  
 
@@ -46,7 +46,7 @@ This effectively can be seen as a sort of “two-step” data validation process
 ## FilterConditions
 
 
-A condition that filters objets and returns the objects that should be checked as part of a Specification.
+A condition that filters objects and returns the objects that should be checked as part of a Specification.
 
 It can also be a combined set of filter conditions.
 
