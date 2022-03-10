@@ -25,7 +25,7 @@ _'Columns must be shorter than 3 meters'_
 By decoupling the rule from the targets of the rule, we can see that this specification can be composed by two conditions: a filter condition that returns the “who” (Columns), followed by a check condition that gives the actual verification rule (shorter than). Constructing in this way we achieve the same result: 
 
 
-“is a Column” “must be shorter than 3 meters”
+_'is a Column' 'must be shorter than 3 meters'_
  
 Thanks to this structuring, a specification can be applied to any heterogeneous set of objects. 
  
