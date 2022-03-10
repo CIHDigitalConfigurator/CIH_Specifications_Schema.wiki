@@ -30,7 +30,7 @@ By decoupling the rule from the targets of the rule, we can see that this specif
 Thanks to this structuring, a specification can be applied to any heterogeneous set of objects. 
  
 
-<img width="350" alt="image" src="https://user-images.githubusercontent.com/6352844/157032241-600d90e4-b0a1-4c49-9a76-8ad9a59ce522.png">
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/6352844/157032241-600d90e4-b0a1-4c49-9a76-8ad9a59ce522.png">
 
 
 In conclusion, we can say that an Object Specification is defined as: 
