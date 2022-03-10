@@ -1,3 +1,14 @@
+# Object Specifications
+
+An object specification defines a set of allowable values and constraints for the object’s properties. This enables verification of object instances to be performed against the encoded predefined checks – determining if the instance of the object meets the specification and is valid or not. A programmatic definition of a **Specification** compatible with the **Common Configurator Framework** (CCF) can be described as follows: 
+
+**A Specification is given by “some conditions that some objects must respect”.** 
+
+From this generic definition, it follows that there has to be a way for the **Specification** to distinguish between the objects that _must comply_ with the given **Conditions** (rules) and other objects that _do not need to comply_ with those **Conditions**. In other words, there has to be a way for the Specification to **filter** the objects that must be verified.  
+
+Once we have identified the objects that must be verified, the _Filtered Objects_, a Condition can be applied to them, and they can be _**checked**_ against this condition.  
+
+Key to both operations, the _**filtering**_ of relevant objects and the _**checking**_ of these latter against some rules, are what we call **Conditions**.
 
 # Conditions
 
