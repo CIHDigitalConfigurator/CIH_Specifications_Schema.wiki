@@ -71,4 +71,20 @@ The check condition here is a process that verifies that Column objects - as pas
 
 ## Pre-defined conditions
 
+The repository includes some schemas for specific Conditions that can be used with the CCF.
 
+### ValueCondition
+This Condition checks the value associated with a certain property of an object, which can be found under a certain property name.
+
+See [its Json-schema](https://github.com/CIHDigitalConfigurator/CIH_Specifications_Schema/blob/df6b089d0d3501a68f0fc6ea8e455279d52f552f/1_Schemas/Conditions/ValueCondition.json).
+
+### LogicalCondition
+Condition that is made by the combination of several conditions. Each condition is combined to the others using a Boolean Operator (AND/OR/NOT/etc). E.g. If AND is used, then the LogicalCondition will be considering a pass only if the an object satisfies all the given Conditions.
+
+See [its Json-schema](https://github.com/CIHDigitalConfigurator/CIH_Specifications_Schema/blob/df6b089d0d3501a68f0fc6ea8e455279d52f552f/1_Schemas/Conditions/LogicalCondition.json).
+
+
+# DomainCondition
+Condition that verifies if the value of a Property of the object is within a certain domain (range).
+
+See [its Json-schema](https://github.com/CIHDigitalConfigurator/CIH_Specifications_Schema/blob/df6b089d0d3501a68f0fc6ea8e455279d52f552f/1_Schemas/Conditions/IsInDomain.json).
