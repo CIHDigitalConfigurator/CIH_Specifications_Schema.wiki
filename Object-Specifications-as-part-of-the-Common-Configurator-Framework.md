@@ -76,9 +76,9 @@ The repository includes some schemas for specific Conditions that can be used wi
 ### ValueCondition
 This Condition checks the value associated with a certain property of an object, which can be found under a certain property name.
 
-See [its Json-schema](https://github.com/CIHDigitalConfigurator/CIH_Toolkit/blob/41e372786004df332cf7aa7ab23463f638ade966/CIH_oM/Conditions/_Generic%20Conditions/ValueCondition.cs).
+See [its Json-schema](https://github.com/CIHDigitalConfigurator/CIH_Specifications_Schema/blob/df6b089d0d3501a68f0fc6ea8e455279d52f552f/1_Schemas/Conditions/ValueCondition.json).
 
-
+See [the corresponding BHoM's C# implementation](https://github.com/CIHDigitalConfigurator/CIH_Toolkit/blob/41e372786004df332cf7aa7ab23463f638ade966/CIH_oM/Conditions/_Generic%20Conditions/ValueCondition.cs).
 
 ### LogicalCondition
 Condition that is made by the combination of several conditions. Each condition is combined to the others using a Boolean Operator (AND/OR/NOT/etc). E.g. If AND is used, then the LogicalCondition will be considering a pass only if the an object satisfies all the given Conditions.
