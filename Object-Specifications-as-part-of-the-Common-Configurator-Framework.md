@@ -88,7 +88,7 @@ See [its Json-schema](https://github.com/CIHDigitalConfigurator/CIH_Specificatio
 See [the corresponding BHoM's C# implementation](https://github.com/CIHDigitalConfigurator/CIH_Toolkit/blob/41e372786004df332cf7aa7ab23463f638ade966/CIH_oM/Conditions/_Generic%20Conditions/LogicalCondition.cs).
 
 
-## DomainCondition
+### DomainCondition
 Condition that verifies if the value of a Property of the object is within a certain domain (range).
 
 See [its Json-schema](https://github.com/CIHDigitalConfigurator/CIH_Specifications_Schema/blob/df6b089d0d3501a68f0fc6ea8e455279d52f552f/1_Schemas/Conditions/IsInDomain.json).
