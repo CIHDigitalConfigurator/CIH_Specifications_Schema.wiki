@@ -69,3 +69,6 @@ For the Specification:
 
 The check condition here is a process that verifies that Column objects - as passed by the FilterCondition - are "shorter than 3 meters".
 
+## Pre-defined conditions
+
+
