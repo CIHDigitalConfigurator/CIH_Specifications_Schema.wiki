@@ -8,9 +8,27 @@ From this generic definition, it follows that there has to be a way for the **Sp
 
 Once we have identified the objects that must be verified, the _Filtered Objects_, a Condition can be applied to them, and they can be _**checked**_ against this condition.  
 
-Key to both operations, the _**filtering**_ of relevant objects and the _**checking**_ of these latter against some rules, are what we call **Conditions**.
+Key to both operations, the _**filtering**_ of relevant objects and the _**checking**_ of these latter against some rules, are what we call [**Conditions**](#Conditions), explained in detail below.
 
-# Conditions
+## Specification schema
+
+The Common Object Schema is developed to be language-agnostic. To achieve this, the schema for the Specifications, as well as the schema for the Conditions, is developed under the [Json-schema.org](Json-schema.org) standard. 
+
+This means that it is possible to author CCF-compatible Specifications and objects from any programming language (not limited to C#), as long as they can be serialised to JSON compatible with the schema.
+
+A specification needs the properties described in [its schema](https://github.com/CIHDigitalConfigurator/CIH_Specifications_Schema/blob/df6b089d0d3501a68f0fc6ea8e455279d52f552f/1_Schemas/Specification.json), which are:
+- A name for the Specification
+- An identifier for the Specification
+- The [FilterConditions](#filterConditions)
+- The [CheckConditions](#checkConditions)
+
+
+### Schema compatibility verification
+Any Json-schema verification tool can be used to check if JSON data is compatible with the CCF schemas. See [some examples here](https://github.com/CIHDigitalConfigurator/CIH_Specifications_Schema/wiki/Example-jsons).
+
+
+
+## Conditions
 
 A condition is simply a rule. Furthermore, the condition does not specify who is to respect this rule.  
 
@@ -43,14 +61,14 @@ In conclusion, we can say that an Object Specification is defined as:
 This effectively can be seen as a sort of “two-step” data validation process.  
 
 
-## FilterConditions
+### FilterConditions
 
 
 A condition that filters objects and returns the objects that should be checked as part of a Specification.
 
 It can also be a combined set of filter conditions.
 
-### Example
+#### Example
 
 For the Specification:
 > “Columns must be shorter than 3 meters” 
@@ -58,11 +76,11 @@ For the Specification:
 The filter condition is a condition that returns the “who”, i.e. the objects that are Columns.
 
 
-## CheckConditions
+### CheckConditions
 
 Conditions that verifies that the objects passed by the Filter Conditions respect some clause.
 
-### Example
+#### Example
 
 For the Specification:
 > “Columns must be shorter than 3 meters” 
